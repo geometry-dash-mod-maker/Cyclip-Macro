@@ -1,0 +1,25 @@
+{
+  "geode": "5.0.0",
+  "gd": {
+    "win": "2.208",
+    "android": "2.208",
+    "mac": "2.208"
+  },
+  "id": "yourname.simplemacro",
+  "name": "Simple Macro",
+  "version": "v1.0.0",
+  "developer": "yourname",
+  "description": "Record and replay frame-based inputs. Practice/TAS tool.",
+  "settings": {
+    "record-key": {
+      "type": "keybind",
+      "name": "Record Toggle",
+      "default": "F1"
+    },
+    "play-key": {
+      "type": "keybind",
+      "name": "Playback Toggle",
+      "default": "F2"
+    }
+  }
+}
