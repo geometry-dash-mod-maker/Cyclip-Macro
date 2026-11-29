@@ -2,7 +2,6 @@
 #include <Geode/modify/GJBaseGameLayer.hpp>
 #include <Geode/modify/PlayLayer.hpp>
 #include <fstream>
-#include <sstream>
 #include <vector>
 
 using namespace geode::prelude;
@@ -47,7 +46,7 @@ static void loadMacro() {
 }
 
 class $modify(MacroGameLayer, GJBaseGameLayer) {
-    void processCommands(float dt) {
+    void processCommands(float dt, bool isHalfTick, bool isLastTick) {
         if (g_mode == Mode::Play) {
             g_injecting = true;
             while (g_index < g_macro.size() && g_macro[g_index].frame <= g_frame) {
@@ -56,7 +55,7 @@ class $modify(MacroGameLayer, GJBaseGameLayer) {
             }
             g_injecting = false;
         }
-        GJBaseGameLayer::processCommands(dt);
+        GJBaseGameLayer::processCommands(dt, isHalfTick, isLastTick);
         g_frame++;
     }
 
