@@ -1,14 +1,14 @@
 {
-  "geode": "5.0.0",
+  "geode": "5.11.2",
   "gd": {
-    "win": "2.208",
-    "android": "2.208",
-    "mac": "2.208"
+    "win": "2.2081",
+    "android": "2.2081",
+    "mac": "2.2081"
   },
-  "id": "yourname.simplemacro",
-  "name": "Simple Macro",
+  "id": "geometry-dash-mod-maker.cyclip-macro",
+  "name": "Cyclip Macro",
   "version": "v1.0.0",
-  "developer": "yourname",
+  "developer": "geometry-dash-mod-maker",
   "description": "Record and replay frame-based inputs. Practice/TAS tool.",
   "settings": {
     "record-key": {
